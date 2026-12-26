@@ -1,0 +1,28 @@
+# robots.txt — Replace https://yourdomain.com with your live domain
+
+User-agent: *
+Allow: /
+
+# Google Search & AI Overviews
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI / ChatGPT Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Perplexity AI Crawler
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic / Claude Crawler
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
