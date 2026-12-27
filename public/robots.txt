@@ -2,27 +2,43 @@
 
 User-agent: *
 Allow: /
+Disallow: /404.html
 
-# Google Search & AI Overviews
+# Search Engine Crawlers
 User-agent: Googlebot
 Allow: /
 
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI & Generative Search Crawlers
 User-agent: Google-Extended
 Allow: /
 
-# OpenAI / ChatGPT Crawlers
 User-agent: GPTBot
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-# Perplexity AI Crawler
 User-agent: PerplexityBot
 Allow: /
 
-# Anthropic / Claude Crawler
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+# Discovery Files
 Sitemap: https://yourdomain.com/sitemap.xml
+# LLMs guide: https://yourdomain.com/llms.txt

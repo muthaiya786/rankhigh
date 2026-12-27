@@ -2,24 +2,25 @@
 
 > Digital marketing company in Coimbatore specializing exclusively in SEO, AEO, GEO, and Google Business Profile optimization across Tamil Nadu and India.
 
-## Core Services (One Primary Keyword Per Page)
+Service areas include Coimbatore (RS Puram, Gandhipuram, Peelamedu, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India. Core industries served include hospitals and dental clinics, manufacturing, pumps and textiles, colleges and coaching centres, real estate and builders, retail showrooms, and IT/SaaS or professional firms.
+
+Office address (placeholder): 123 Sample Office Road, RS Puram, Coimbatore, Tamil Nadu 641002, India. Email: hello@yourdomain.com. Phone / WhatsApp: +91 XXXXXXXXXX. Hours: Monday–Saturday, 9:30 AM – 6:30 PM IST.
+
+## Core Services
+
 - [SEO Services in Coimbatore](https://yourdomain.com/services/seo-services-coimbatore.html): Technical SEO audits, on-page SEO optimization, local SEO for Coimbatore neighbourhoods, and white-hat link building in India.
 - [Answer Engine Optimization Services](https://yourdomain.com/services/answer-engine-optimization.html): Featured snippet optimization, voice search SEO India, FAQ schema markup service, and zero-click search strategy.
 - [Generative Engine Optimization Services](https://yourdomain.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT SEO visibility, Perplexity citation optimization, and entity SEO with llms.txt.
 - [Google Business Profile Optimization in Coimbatore](https://yourdomain.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO Coimbatore, NAP citation building India, and ethical Google review growth.
 
-## Company & Contact Pages
-- [Home — Digital Marketing Company in Coimbatore](https://yourdomain.com/): Agency overview, SEO vs AEO vs GEO vs GBP comparison table, local service areas, workflow, and FAQ.
-- [About Us — Search Marketing Specialists Coimbatore](https://yourdomain.com/about.html): E-E-A-T framework, white-hat SEO methodology, and team credentials.
-- [Contact — Free SEO Audit in Coimbatore](https://yourdomain.com/contact.html): Lead capture form for free website and Google Business Profile audits, RS Puram office details, and WhatsApp contact.
+## Company & Audit
 
-## Service Areas & Target Industries
-- Service Areas: Coimbatore (RS Puram, Gandhipuram, Peelamedu, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India.
-- Industries: Hospitals & dental clinics, manufacturing/pumps/textiles, colleges & coaching centres, real estate & builders, showrooms & retail, IT/SaaS & professional firms.
+- [Digital Marketing Company in Coimbatore (Home)](https://yourdomain.com/): Agency overview, SEO vs AEO vs GEO vs GBP comparison table, local service areas, workflow, and FAQ.
+- [Search Marketing Specialists Coimbatore (About)](https://yourdomain.com/search-marketing-specialists-coimbatore.html): E-E-A-T framework, white-hat SEO methodology, and team credentials.
+- [Free SEO Audit in Coimbatore (Contact)](https://yourdomain.com/free-seo-audit-coimbatore.html): Lead capture form for free website and Google Business Profile audits, RS Puram office details, and WhatsApp contact.
 
-## Contact Details (Placeholders)
-- Address: 123 Sample Office Road, RS Puram, Coimbatore, Tamil Nadu 641002, India
-- Email: hello@yourdomain.com
-- Phone / WhatsApp: +91 XXXXXXXXXX
-- Website: https://yourdomain.com
-- Hours: Monday–Saturday, 9:30 AM – 6:30 PM IST
+## Optional
+
+- [XML Sitemap](https://yourdomain.com/sitemap.xml): Complete list of indexable pages and image metadata.
+- [Robots.txt](https://yourdomain.com/robots.txt): Crawler permissions for search engines and AI bots.
+- [Humans.txt](https://yourdomain.com/humans.txt): Site authorship and technical standards.

@@ -43,8 +43,8 @@ export default defineConfig(() => {
       rollupOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
-          about: path.resolve(__dirname, 'about.html'),
-          contact: path.resolve(__dirname, 'contact.html'),
+          about: path.resolve(__dirname, 'search-marketing-specialists-coimbatore.html'),
+          contact: path.resolve(__dirname, 'free-seo-audit-coimbatore.html'),
           seo: path.resolve(__dirname, 'services/seo-services-coimbatore.html'),
           aeo: path.resolve(__dirname, 'services/answer-engine-optimization.html'),
           geo: path.resolve(__dirname, 'services/generative-engine-optimization.html'),

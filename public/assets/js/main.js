@@ -77,6 +77,13 @@
         trigger.setAttribute('aria-expanded', String(!isOpen));
       });
 
+      dropdown.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          dropdown.classList.remove('is-open');
+          trigger.setAttribute('aria-expanded', 'false');
+        });
+      });
+
       document.addEventListener('click', function (event) {
         if (!dropdown.contains(event.target)) {
           dropdown.classList.remove('is-open');
@@ -117,10 +124,18 @@
       var errEl = contactForm.querySelector('[data-error-for="' + fieldId + '"]');
       var inputEl = contactForm.querySelector('#' + fieldId);
       if (errEl) {
+        if (!errEl.id) {
+          errEl.id = fieldId + '-error';
+        }
         errEl.textContent = message;
       }
       if (inputEl) {
         inputEl.setAttribute('aria-invalid', message ? 'true' : 'false');
+        if (message && errEl) {
+          inputEl.setAttribute('aria-describedby', errEl.id);
+        } else {
+          inputEl.removeAttribute('aria-describedby');
+        }
       }
     }
 
@@ -130,6 +145,7 @@
       });
       contactForm.querySelectorAll('[aria-invalid="true"]').forEach(function (el) {
         el.setAttribute('aria-invalid', 'false');
+        el.removeAttribute('aria-describedby');
       });
     }
 

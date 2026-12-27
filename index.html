@@ -20,10 +20,22 @@
       name="description"
       content="Leading digital marketing company in Coimbatore focused on SEO, AEO, GEO &amp; Google Business Profile. Grow Google and AI search leads. Book a free audit today."
     />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Your Brand" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="format-detection" content="telephone=yes" />
+    <meta name="geo.region" content="IN-TN" />
+    <meta name="geo.placename" content="Coimbatore, Tamil Nadu, India" />
+    <meta name="geo.position" content="11.0168;76.9558" />
+    <meta name="ICBM" content="11.0168, 76.9558" />
+
     <link rel="canonical" href="https://yourdomain.com/" />
     <link rel="alternate" hreflang="en-in" href="https://yourdomain.com/" />
     <link rel="alternate" hreflang="x-default" href="https://yourdomain.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -36,6 +48,10 @@
     />
     <meta property="og:url" content="https://yourdomain.com/" />
     <meta property="og:image" content="https://yourdomain.com/assets/images/digital-marketing-company-coimbatore-office.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="714" />
+    <meta property="og:image:alt" content="Strategy workspace of our digital marketing company in Coimbatore with natural daylight" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -45,6 +61,7 @@
       content="Specialist SEO, AEO, GEO, and Google Business Profile services helping Coimbatore and Tamil Nadu businesses win organic and AI search visibility."
     />
     <meta name="twitter:image" content="https://yourdomain.com/assets/images/digital-marketing-company-coimbatore-office.jpg" />
+    <meta name="twitter:image:alt" content="Strategy workspace of our digital marketing company in Coimbatore with natural daylight" />
 
     <!-- Preload Hero LCP Image (WebP) -->
     <link
@@ -57,16 +74,16 @@
     />
 
     <!-- Fonts -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//fonts.gstatic.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" /></noscript>
 
     <link rel="stylesheet" href="/assets/css/style.css" />
 
-    <!-- Structured Data: Organization, LocalBusiness, WebSite & FAQPage -->
+    <!-- Structured Data: Organization, LocalBusiness/ProfessionalService, WebSite, WebPage, ImageObject, OfferCatalog & FAQPage -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -76,9 +93,24 @@
             "@id": "https://yourdomain.com/#organization",
             "name": "Your Brand",
             "url": "https://yourdomain.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://yourdomain.com/#logo",
+              "url": "https://yourdomain.com/favicon.svg",
+              "width": 64,
+              "height": 64
+            },
             "description": "Digital marketing company in Coimbatore specializing exclusively in SEO, AEO, GEO, and Google Business Profile optimization.",
             "email": "hello@yourdomain.com",
             "telephone": "+91 XXXXXXXXXX",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+91 XXXXXXXXXX",
+              "email": "hello@yourdomain.com",
+              "contactType": "customer service",
+              "areaServed": "IN",
+              "availableLanguage": ["en", "ta"]
+            },
             "areaServed": [
               { "@type": "City", "name": "Coimbatore" },
               { "@type": "State", "name": "Tamil Nadu" },
@@ -93,7 +125,7 @@
             ]
           },
           {
-            "@type": "LocalBusiness",
+            "@type": ["LocalBusiness", "ProfessionalService"],
             "@id": "https://yourdomain.com/#localbusiness",
             "name": "Your Brand",
             "url": "https://yourdomain.com/",
@@ -101,6 +133,7 @@
             "telephone": "+91 XXXXXXXXXX",
             "email": "hello@yourdomain.com",
             "priceRange": "₹₹",
+            "currenciesAccepted": "INR",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "123 Sample Office Road, RS Puram",
@@ -109,6 +142,12 @@
               "postalCode": "641002",
               "addressCountry": "IN"
             },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 11.0168,
+              "longitude": 76.9558
+            },
+            "hasMap": "https://maps.google.com/?q=RS+Puram+Coimbatore+Tamil+Nadu",
             "openingHoursSpecification": [
               {
                 "@type": "OpeningHoursSpecification",
@@ -117,6 +156,44 @@
                 "closes": "18:30"
               }
             ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Search & AI Visibility Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SEO Services in Coimbatore",
+                    "url": "https://yourdomain.com/services/seo-services-coimbatore.html"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Answer Engine Optimization Services",
+                    "url": "https://yourdomain.com/services/answer-engine-optimization.html"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Generative Engine Optimization Services",
+                    "url": "https://yourdomain.com/services/generative-engine-optimization.html"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google Business Profile Optimization in Coimbatore",
+                    "url": "https://yourdomain.com/services/google-business-profile-optimization.html"
+                  }
+                }
+              ]
+            },
             "parentOrganization": {
               "@id": "https://yourdomain.com/#organization"
             }
@@ -126,10 +203,35 @@
             "@id": "https://yourdomain.com/#website",
             "url": "https://yourdomain.com/",
             "name": "Your Brand",
+            "description": "Helping Businesses Rank on Google, Answer Engines & AI Search.",
             "publisher": {
               "@id": "https://yourdomain.com/#organization"
             },
             "inLanguage": "en-IN"
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://yourdomain.com/#primaryimage",
+            "url": "https://yourdomain.com/assets/images/digital-marketing-company-coimbatore-office.jpg",
+            "width": 1280,
+            "height": 714,
+            "caption": "Strategy workspace of our digital marketing company in Coimbatore"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://yourdomain.com/#webpage",
+            "url": "https://yourdomain.com/",
+            "name": "Digital Marketing Company in Coimbatore | Your Brand",
+            "isPartOf": { "@id": "https://yourdomain.com/#website" },
+            "about": { "@id": "https://yourdomain.com/#organization" },
+            "primaryImageOfPage": { "@id": "https://yourdomain.com/#primaryimage" },
+            "datePublished": "2026-12-26",
+            "dateModified": "2026-12-27",
+            "inLanguage": "en-IN",
+            "speakable": {
+              "@type": "SpeakableSpecification",
+              "cssSelector": ["h1", ".answer-box p"]
+            }
           },
           {
             "@type": "FAQPage",
@@ -198,39 +300,39 @@
               class="nav-dropdown-trigger"
               data-dropdown-trigger
               aria-expanded="false"
-              aria-haspopup="true"
+              aria-controls="services-menu"
             >
               Services
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="m6 9 6 6 6-6" />
               </svg>
             </button>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="services/seo-services-coimbatore.html" class="dropdown-item" role="menuitem">
+            <div id="services-menu" class="nav-dropdown-menu">
+              <a href="services/seo-services-coimbatore.html" class="dropdown-item">
                 <strong>SEO Services</strong>
                 <span>Technical, On-Page, Off-Page &amp; Local SEO</span>
               </a>
-              <a href="services/answer-engine-optimization.html" class="dropdown-item" role="menuitem">
+              <a href="services/answer-engine-optimization.html" class="dropdown-item">
                 <strong>AEO Services</strong>
                 <span>Featured Snippets, Voice Search &amp; Schema</span>
               </a>
-              <a href="services/generative-engine-optimization.html" class="dropdown-item" role="menuitem">
+              <a href="services/generative-engine-optimization.html" class="dropdown-item">
                 <strong>GEO Services</strong>
                 <span>AI Overviews, ChatGPT &amp; Perplexity Visibility</span>
               </a>
-              <a href="services/google-business-profile-optimization.html" class="dropdown-item" role="menuitem">
+              <a href="services/google-business-profile-optimization.html" class="dropdown-item">
                 <strong>Google Business Profile</strong>
                 <span>Map Pack Rankings, Reviews &amp; Local Calls</span>
               </a>
             </div>
           </div>
 
-          <a href="about.html" class="nav-link">About</a>
-          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="search-marketing-specialists-coimbatore.html" class="nav-link">About</a>
+          <a href="free-seo-audit-coimbatore.html" class="nav-link">Contact</a>
         </nav>
 
         <div class="header-actions">
-          <a href="contact.html" class="btn btn--primary btn--sm header-cta">Get Free Audit</a>
+          <a href="free-seo-audit-coimbatore.html" class="btn btn--primary btn--sm header-cta">Get Free Audit</a>
           <button
             type="button"
             class="menu-toggle"
@@ -257,9 +359,9 @@
           <a href="services/generative-engine-optimization.html" class="mobile-nav-sublink">GEO Services</a>
           <a href="services/google-business-profile-optimization.html" class="mobile-nav-sublink">Google Business Profile</a>
         </div>
-        <a href="about.html" class="mobile-nav-link">About Us</a>
-        <a href="contact.html" class="mobile-nav-link">Contact</a>
-        <a href="contact.html" class="btn btn--primary mobile-nav-cta">Get Free Audit</a>
+        <a href="search-marketing-specialists-coimbatore.html" class="mobile-nav-link">About Us</a>
+        <a href="free-seo-audit-coimbatore.html" class="mobile-nav-link">Contact</a>
+        <a href="free-seo-audit-coimbatore.html" class="btn btn--primary mobile-nav-cta">Get Free Audit</a>
       </div>
     </nav>
 
@@ -282,7 +384,7 @@
                 rely on—plus AI search optimization services and Google Maps ranking Coimbatore customers trust.
               </p>
               <div class="btn-group">
-                <a href="contact.html" class="btn btn--primary">Get Free Audit</a>
+                <a href="free-seo-audit-coimbatore.html" class="btn btn--primary">Get Free Audit</a>
                 <a href="#services" class="btn btn--secondary">Explore Our 4 Services</a>
               </div>
               <p class="hero-note">
@@ -452,7 +554,7 @@
           </div>
 
           <div class="table-wrap" role="region" aria-label="Comparison table of SEO, AEO, GEO, and GBP" tabindex="0">
-            <table class="data-table">
+            <table class="data-table" aria-label="Comparison of SEO, AEO, GEO, and Google Business Profile">
               <thead>
                 <tr>
                   <th scope="col">Factor</th>
@@ -699,7 +801,7 @@
           </div>
 
           <div class="author-byline">
-            <span>Reviewed by <strong><a href="about.html#leadership" class="text-link">[Founder Name]</a></strong>, Lead Search Strategist</span>
+            <span>Reviewed by <strong><a href="search-marketing-specialists-coimbatore.html#leadership" class="text-link">[Founder Name]</a></strong>, Lead Search Strategist</span>
             <span class="meta-sep" aria-hidden="true">·</span>
             <span>Last updated: <time datetime="2026-12-27">December 2026</time></span>
           </div>
@@ -785,7 +887,7 @@
                 Request a free audit of your website, Google Maps listing, structured data, and AI search
                 readiness.
               </p>
-              <a href="contact.html" class="btn btn--primary">Get Free Audit</a>
+              <a href="free-seo-audit-coimbatore.html" class="btn btn--primary">Get Free Audit</a>
               <a
                 href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20a%20free%20SEO%20and%20GBP%20audit."
                 class="btn btn--whatsapp"
@@ -814,8 +916,8 @@
               </p>
             </div>
             <div class="btn-group">
-              <a href="contact.html" class="btn btn--primary">Get Free Audit</a>
-              <a href="about.html" class="btn btn--secondary">Meet Our Specialists</a>
+              <a href="free-seo-audit-coimbatore.html" class="btn btn--primary">Get Free Audit</a>
+              <a href="search-marketing-specialists-coimbatore.html" class="btn btn--secondary">Meet Our Specialists</a>
             </div>
           </div>
         </div>
@@ -847,8 +949,8 @@
             <h3 class="footer-heading">Company</h3>
             <ul class="footer-links">
               <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About Us</a></li>
-              <li><a href="contact.html">Free SEO Audit</a></li>
+              <li><a href="search-marketing-specialists-coimbatore.html">About Us</a></li>
+              <li><a href="free-seo-audit-coimbatore.html">Free SEO Audit</a></li>
               <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>

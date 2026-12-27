@@ -1,16 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://yourdomain.com/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yourdomain.com/assets/images/digital-marketing-company-coimbatore-office.webp</image:loc>
+      <image:title>Digital Marketing Company in Coimbatore Office Workspace</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yourdomain.com/assets/images/local-seo-services-coimbatore-map-strategy.webp</image:loc>
+      <image:title>Local SEO Services Coimbatore Neighbourhood Strategy Map</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://yourdomain.com/about.html</loc>
+    <loc>https://yourdomain.com/search-marketing-specialists-coimbatore.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yourdomain.com/assets/images/search-marketing-specialists-coimbatore-team.webp</image:loc>
+      <image:title>Search Marketing Specialists in Coimbatore Team</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://yourdomain.com/services/seo-services-coimbatore.html</loc>
@@ -37,9 +52,13 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://yourdomain.com/contact.html</loc>
+    <loc>https://yourdomain.com/free-seo-audit-coimbatore.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yourdomain.com/assets/images/coimbatore-seo-audit-consultation-room.webp</image:loc>
+      <image:title>Coimbatore SEO Audit Consultation Room</image:title>
+    </image:image>
   </url>
 </urlset>

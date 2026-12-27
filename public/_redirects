@@ -1,5 +1,7 @@
-# Permanent 301 redirects for renamed keyword-optimized service URLs
+# Permanent 301 redirects for renamed keyword-optimized URLs
 /services/seo.html /services/seo-services-coimbatore.html 301
 /services/aeo.html /services/answer-engine-optimization.html 301
 /services/geo.html /services/generative-engine-optimization.html 301
 /services/google-business-profile.html /services/google-business-profile-optimization.html 301
+/about.html /search-marketing-specialists-coimbatore.html 301
+/contact.html /free-seo-audit-coimbatore.html 301

@@ -19,6 +19,16 @@
       "source": "/services/google-business-profile.html",
       "destination": "/services/google-business-profile-optimization.html",
       "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/search-marketing-specialists-coimbatore.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/free-seo-audit-coimbatore.html",
+      "permanent": true
     }
   ],
   "headers": [
@@ -32,6 +42,24 @@
       ]
     },
     {
+      "source": "/(sitemap.xml|robots.txt|llms.txt|humans.txt|site.webmanifest)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(llms.txt|robots.txt|humans.txt)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
       "source": "/(.*)",
       "headers": [
         {
@@ -39,8 +67,20 @@
           "value": "nosniff"
         },
         {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
         }
       ]
     }

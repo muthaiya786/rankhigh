@@ -1,0 +1,9 @@
+/* TEAM */
+Agency: Your Brand
+Site: https://yourdomain.com
+Location: Coimbatore, Tamil Nadu, India
+Contact: hello@yourdomain.com
+
+/* STANDARDS */
+Standards: Semantic HTML5, CSS Grid & Flexbox, Schema.org JSON-LD, XML Sitemap + Image Sitemap, llms.txt, robots.txt, WCAG AA
+Last update: 2026-12-27

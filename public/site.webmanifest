@@ -1,0 +1,19 @@
+{
+  "name": "Your Brand — SEO, AEO, GEO & GBP Agency",
+  "short_name": "Your Brand",
+  "description": "Digital marketing company in Coimbatore specializing exclusively in SEO, AEO, GEO, and Google Business Profile optimization.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
