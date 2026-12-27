@@ -1,8 +1,8 @@
 /* TEAM */
-Agency: Your Brand
+Agency: RankHigh Agency
 Site: https://yourdomain.com
 Location: Coimbatore, Tamil Nadu, India
-Contact: hello@yourdomain.com
+Contact: info@rankhighagency.com
 
 /* STANDARDS */
 Standards: Semantic HTML5, CSS Grid & Flexbox, Schema.org JSON-LD, XML Sitemap + Image Sitemap, llms.txt, robots.txt, WCAG AA

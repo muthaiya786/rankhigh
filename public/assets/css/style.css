@@ -416,22 +416,23 @@ p {
 .nav-dropdown-menu {
   position: absolute;
   top: calc(100% + 0.65rem);
-  left: -0.75rem;
-  min-width: 260px;
-  padding: 0.5rem;
+  left: -4rem;
+  min-width: 520px;
+  padding: 0.65rem;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
   display: none;
-  flex-direction: column;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem;
   z-index: 120;
 }
 
 .nav-dropdown.is-open .nav-dropdown-menu,
 .nav-dropdown:hover .nav-dropdown-menu,
 .nav-dropdown:focus-within .nav-dropdown-menu {
-  display: flex;
+  display: grid;
 }
 
 .dropdown-item {

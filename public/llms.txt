@@ -1,23 +1,26 @@
-# Your Brand
+# RankHigh Agency
 
-> Digital marketing company in Coimbatore specializing exclusively in SEO, AEO, GEO, and Google Business Profile optimization across Tamil Nadu and India.
+> SEO company in Coimbatore offering local SEO, technical SEO, ecommerce SEO, Google Business Profile optimization, AEO, and GEO services across Tamil Nadu and India.
 
-Service areas include Coimbatore (RS Puram, Gandhipuram, Peelamedu, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India. Core industries served include hospitals and dental clinics, manufacturing, pumps and textiles, colleges and coaching centres, real estate and builders, retail showrooms, and IT/SaaS or professional firms.
+Service areas include Coimbatore (Peelamedu, Hope College, RS Puram, Gandhipuram, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India. Core industries served include hospitals and dental clinics, manufacturing, pumps and textiles, colleges and coaching centres, real estate and builders, retail showrooms, ecommerce stores, and IT/SaaS or professional firms.
 
-Office address (placeholder): 123 Sample Office Road, RS Puram, Coimbatore, Tamil Nadu 641002, India. Email: hello@yourdomain.com. Phone / WhatsApp: +91 XXXXXXXXXX. Hours: Monday–Saturday, 9:30 AM – 6:30 PM IST.
+Office address: No. 90, Srinagar, First Floor, Backside Hopes College Bus Stop, Peelamedu, Coimbatore - 641004, Tamil Nadu, India. Email: info@rankhighagency.com. Phone / WhatsApp: +91 95005 65168. Hours: Monday–Saturday, 9:30 AM – 6:30 PM IST.
 
-## Core Services
+## SEO Services in Coimbatore
 
-- [SEO Services in Coimbatore](https://yourdomain.com/services/seo-services-coimbatore.html): Technical SEO audits, on-page SEO optimization, local SEO for Coimbatore neighbourhoods, and white-hat link building in India.
-- [Answer Engine Optimization Services](https://yourdomain.com/services/answer-engine-optimization.html): Featured snippet optimization, voice search SEO India, FAQ schema markup service, and zero-click search strategy.
-- [Generative Engine Optimization Services](https://yourdomain.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT SEO visibility, Perplexity citation optimization, and entity SEO with llms.txt.
-- [Google Business Profile Optimization in Coimbatore](https://yourdomain.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO Coimbatore, NAP citation building India, and ethical Google review growth.
+- [SEO Company in Coimbatore (Pillar Page)](https://yourdomain.com/): Main agency hub covering all 7 SEO, Maps, and AI search services, local pricing guide, process, and FAQs.
+- [SEO Services in Coimbatore](https://yourdomain.com/services/seo-services-coimbatore.html): Complete monthly SEO covering keyword planning, on-page optimization, internal linking, and white-hat link building.
+- [Local SEO Services in Coimbatore](https://yourdomain.com/services/local-seo-services-coimbatore.html): Area landing pages, matching NAP citations across Justdial/Sulekha/IndiaMart, and near-me visibility.
+- [Technical SEO Services in Coimbatore](https://yourdomain.com/services/technical-seo-services-coimbatore.html): Core Web Vitals speed fixes, Google Search Console indexing cleanup, sitemaps, robots.txt, and schema markup.
+- [Ecommerce SEO Services in Coimbatore](https://yourdomain.com/services/ecommerce-seo-services-coimbatore.html): Shopify, WooCommerce, and custom online store SEO for category pages, product descriptions, and Product schema.
+- [Google Business Profile Optimization in Coimbatore](https://yourdomain.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO Coimbatore, weekly posts, and ethical Google review growth.
+- [Answer Engine Optimization Services](https://yourdomain.com/services/answer-engine-optimization.html): Featured snippet optimization, voice search SEO India, FAQ/HowTo schema markup, and direct answers.
+- [Generative Engine Optimization Services](https://yourdomain.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT SEO visibility, Perplexity citation optimization, and entity clarity.
 
 ## Company & Audit
 
-- [Digital Marketing Company in Coimbatore (Home)](https://yourdomain.com/): Agency overview, SEO vs AEO vs GEO vs GBP comparison table, local service areas, workflow, and FAQ.
-- [Search Marketing Specialists Coimbatore (About)](https://yourdomain.com/search-marketing-specialists-coimbatore.html): E-E-A-T framework, white-hat SEO methodology, and team credentials.
-- [Free SEO Audit in Coimbatore (Contact)](https://yourdomain.com/free-seo-audit-coimbatore.html): Lead capture form for free website and Google Business Profile audits, RS Puram office details, and WhatsApp contact.
+- [Search Marketing Specialists Coimbatore (About)](https://yourdomain.com/search-marketing-specialists-coimbatore.html): E-E-A-T framework, white-hat SEO principles, and team credentials.
+- [Free SEO Audit in Coimbatore (Contact)](https://yourdomain.com/free-seo-audit-coimbatore.html): Lead capture form for free website and Google Business Profile audits, Peelamedu office details, and WhatsApp contact.
 
 ## Optional
 
