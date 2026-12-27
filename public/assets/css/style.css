@@ -34,8 +34,8 @@
   --error-ink: #991b1b;
 
   /* Typography */
-  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans', 'DM Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Layout & Spacing */
@@ -49,6 +49,25 @@
   /* Motion */
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --duration: 180ms;
+}
+
+/* Metric-matched Fallback Font Faces (Zero-CLS Webfont Strategy) */
+@font-face {
+  font-family: 'Plus Jakarta Sans Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Roboto');
+  size-adjust: 103.36%;
+  ascent-override: 103.8%;
+  descent-override: 22.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'DM Sans Fallback';
+  src: local('Arial'), local('Helvetica Neue'), local('Roboto');
+  size-adjust: 97.19%;
+  ascent-override: 99.2%;
+  descent-override: 31%;
+  line-gap-override: 0%;
 }
 
 /* Reset */
@@ -588,7 +607,7 @@ p {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: clamp(2rem, 4vw, 3.25rem);
-  align-items: stretch;
+  align-items: center;
 }
 
 .hero-copy {
@@ -600,11 +619,12 @@ p {
 
 .hero-media {
   position: relative;
+  width: 100%;
+  aspect-ratio: 1280 / 714;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--border);
   background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
-  min-height: 260px;
 }
 
 .hero-media img {
@@ -754,15 +774,16 @@ p {
 }
 
 .media-frame {
+  width: 100%;
   border-radius: var(--radius-md);
   overflow: hidden;
   border: 1px solid var(--border);
   background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1200 / 896;
 }
 
 .media-frame--wide {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1200 / 670;
 }
 
 .media-frame img {
@@ -1109,6 +1130,7 @@ textarea.form-control {
 .map-visual {
   position: relative;
   aspect-ratio: 16 / 9;
+  overflow: hidden;
   background-color: #eef2f6;
   display: flex;
   align-items: center;
