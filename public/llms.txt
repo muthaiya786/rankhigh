@@ -1,21 +1,21 @@
 # Your Brand
 
-> Helping Businesses Rank on Google, Answer Engines & AI Search. Specialized digital marketing agency based in Coimbatore, Tamil Nadu, India focusing exclusively on SEO, AEO, GEO, and Google Business Profile optimization.
+> Digital marketing company in Coimbatore specializing exclusively in SEO, AEO, GEO, and Google Business Profile optimization across Tamil Nadu and India.
 
-## Core Services
-- [Search Engine Optimization (SEO)](https://yourdomain.com/services/seo.html): Technical SEO, on-page keyword optimization, off-page authority building, and local SEO for Coimbatore, Tamil Nadu, and Indian businesses.
-- [Answer Engine Optimization (AEO)](https://yourdomain.com/services/aeo.html): Featured snippet capture, voice search readiness, zero-click answer blocks, and FAQPage/HowTo JSON-LD schema markup.
-- [Generative Engine Optimization (GEO)](https://yourdomain.com/services/geo.html): Entity clarity, citation signals, llms.txt discovery, and brand visibility inside Google AI Overviews, ChatGPT, Perplexity, and Gemini.
-- [Google Business Profile (GBP) Optimization](https://yourdomain.com/services/google-business-profile.html): Google Maps Local 3-Pack rankings, NAP citation consistency, posts, Q&A, and ethical review growth strategies.
+## Core Services (One Primary Keyword Per Page)
+- [SEO Services in Coimbatore](https://yourdomain.com/services/seo-services-coimbatore.html): Technical SEO audits, on-page SEO optimization, local SEO for Coimbatore neighbourhoods, and white-hat link building in India.
+- [Answer Engine Optimization Services](https://yourdomain.com/services/answer-engine-optimization.html): Featured snippet optimization, voice search SEO India, FAQ schema markup service, and zero-click search strategy.
+- [Generative Engine Optimization Services](https://yourdomain.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT SEO visibility, Perplexity citation optimization, and entity SEO with llms.txt.
+- [Google Business Profile Optimization in Coimbatore](https://yourdomain.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO Coimbatore, NAP citation building India, and ethical Google review growth.
 
 ## Company & Contact Pages
-- [Home](https://yourdomain.com/): Agency overview, SEO vs AEO vs GEO vs GBP comparison table, local service areas, workflow, and FAQ.
-- [About Us](https://yourdomain.com/about.html): Agency story, E-E-A-T standards, search & AI methodology, and team profile.
-- [Contact / Free Audit](https://yourdomain.com/contact.html): Lead capture form for free search visibility audits, office address, and WhatsApp contact.
+- [Home — Digital Marketing Company in Coimbatore](https://yourdomain.com/): Agency overview, SEO vs AEO vs GEO vs GBP comparison table, local service areas, workflow, and FAQ.
+- [About Us — Search Marketing Specialists Coimbatore](https://yourdomain.com/about.html): E-E-A-T framework, white-hat SEO methodology, and team credentials.
+- [Contact — Free SEO Audit in Coimbatore](https://yourdomain.com/contact.html): Lead capture form for free website and Google Business Profile audits, RS Puram office details, and WhatsApp contact.
 
-## Service Areas & Industries
-- Primary Local Focus: Coimbatore (RS Puram, Gandhipuram, Peelamedu, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India.
-- Key Industries: Hospitals and dental clinics, manufacturing/pumps/textiles, colleges and coaching centres, real estate and interiors, retail showrooms, IT/SaaS, and professional firms.
+## Service Areas & Target Industries
+- Service Areas: Coimbatore (RS Puram, Gandhipuram, Peelamedu, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India.
+- Industries: Hospitals & dental clinics, manufacturing/pumps/textiles, colleges & coaching centres, real estate & builders, showrooms & retail, IT/SaaS & professional firms.
 
 ## Contact Details (Placeholders)
 - Address: 123 Sample Office Road, RS Puram, Coimbatore, Tamil Nadu 641002, India
