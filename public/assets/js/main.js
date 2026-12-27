@@ -6,18 +6,61 @@
   var menuToggle = document.querySelector('[data-menu-toggle]');
   var mobileNav = document.querySelector('[data-mobile-nav]');
 
+  function closeMobileNav(returnFocus) {
+    if (!menuToggle || !mobileNav) return;
+    menuToggle.setAttribute('aria-expanded', 'false');
+    mobileNav.classList.remove('is-open');
+    mobileNav.setAttribute('aria-hidden', 'true');
+    if (returnFocus) {
+      menuToggle.focus();
+    }
+  }
+
+  function openMobileNav() {
+    if (!menuToggle || !mobileNav) return;
+    menuToggle.setAttribute('aria-expanded', 'true');
+    mobileNav.classList.add('is-open');
+    mobileNav.setAttribute('aria-hidden', 'false');
+  }
+
   if (menuToggle && mobileNav) {
-    menuToggle.addEventListener('click', function () {
+    mobileNav.setAttribute('aria-hidden', 'true');
+
+    menuToggle.addEventListener('click', function (event) {
+      event.stopPropagation();
       var isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-      menuToggle.setAttribute('aria-expanded', String(!isOpen));
-      mobileNav.classList.toggle('is-open', !isOpen);
+      if (isOpen) {
+        closeMobileNav(false);
+      } else {
+        openMobileNav();
+      }
+    });
+
+    mobileNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        closeMobileNav(false);
+      });
+    });
+
+    document.addEventListener('click', function (event) {
+      if (
+        mobileNav.classList.contains('is-open') &&
+        !mobileNav.contains(event.target) &&
+        !menuToggle.contains(event.target)
+      ) {
+        closeMobileNav(false);
+      }
     });
 
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && mobileNav.classList.contains('is-open')) {
-        menuToggle.setAttribute('aria-expanded', 'false');
-        mobileNav.classList.remove('is-open');
-        menuToggle.focus();
+        closeMobileNav(true);
+      }
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth >= 860 && mobileNav.classList.contains('is-open')) {
+        closeMobileNav(false);
       }
     });
   }
