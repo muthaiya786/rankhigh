@@ -1,4 +1,4 @@
-# robots.txt — Replace https://yourdomain.com with your live domain
+# robots.txt — RankHigh Agency (https://rankhighagency.com)
 
 User-agent: *
 Allow: /
@@ -40,5 +40,5 @@ User-agent: Applebot-Extended
 Allow: /
 
 # Discovery Files
-Sitemap: https://yourdomain.com/sitemap.xml
-# LLMs guide: https://yourdomain.com/llms.txt
+Sitemap: https://rankhighagency.com/sitemap.xml
+# LLMs guide: https://rankhighagency.com/llms.txt
