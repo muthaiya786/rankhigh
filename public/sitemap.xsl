@@ -109,7 +109,7 @@
         <main class="wrap">
           <h1>XML Sitemap — RankHigh Agency</h1>
           <p class="lead">
-            Generated for <a href="https://rankhighagency.com/">rankhighagency.com</a> to help
+            Generated for <a href="https://rankhigh-gamma.vercel.app/">rankhigh-gamma.vercel.app</a> to help
             Google and other search engines discover every page and image.
           </p>
           <div class="summary">
@@ -154,7 +154,7 @@
             </table>
           </div>
           <p class="note">
-            Submit <strong>https://rankhighagency.com/sitemap.xml</strong> inside Google Search
+            Submit <strong>https://rankhigh-gamma.vercel.app/sitemap.xml</strong> inside Google Search
             Console under <em>Indexing &gt; Sitemaps</em>. Search engines read the underlying XML
             directly; this stylesheet only formats the view in a web browser.
           </p>

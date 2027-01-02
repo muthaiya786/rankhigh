@@ -1,4 +1,4 @@
-# robots.txt — RankHigh Agency (https://rankhighagency.com)
+# robots.txt — RankHigh Agency (https://rankhigh-gamma.vercel.app)
 
 User-agent: *
 Allow: /
@@ -40,5 +40,5 @@ User-agent: Applebot-Extended
 Allow: /
 
 # Discovery Files
-Sitemap: https://rankhighagency.com/sitemap.xml
-# LLMs guide: https://rankhighagency.com/llms.txt
+Sitemap: https://rankhigh-gamma.vercel.app/sitemap.xml
+# LLMs guide: https://rankhigh-gamma.vercel.app/llms.txt

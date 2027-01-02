@@ -8,23 +8,23 @@ Office address: No. 90, Srinagar, First Floor, Backside Hopes College Bus Stop, 
 
 ## SEO Services in Coimbatore
 
-- [SEO Company in Coimbatore (Pillar Page)](https://rankhighagency.com/): Main agency hub covering all 8 SEO, Maps, pricing, and AI search pages, process, and FAQs.
-- [SEO Services in Coimbatore](https://rankhighagency.com/services/seo-services-coimbatore.html): Complete monthly SEO covering keyword research, on-page optimization, organic traffic growth, and white-hat link building.
-- [Local SEO Services in Coimbatore](https://rankhighagency.com/services/local-seo-services-coimbatore.html): Area landing pages, matching NAP citations across Justdial/Sulekha/IndiaMart, and near-me local pack rankings.
-- [Technical SEO Services in Coimbatore](https://rankhighagency.com/services/technical-seo-services-coimbatore.html): Core Web Vitals speed fixes, Google Search Console indexing cleanup, XML sitemaps, robots.txt, and schema markup.
-- [Ecommerce SEO Services in Coimbatore](https://rankhighagency.com/services/ecommerce-seo-services-coimbatore.html): Shopify, WooCommerce, and custom online store SEO for category rankings, product descriptions, and Product schema.
-- [Google Business Profile Optimization Coimbatore](https://rankhighagency.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO, weekly posts, business listing accuracy, and ethical review growth.
-- [Answer Engine Optimization Services](https://rankhighagency.com/services/answer-engine-optimization.html): Featured snippet optimization, People Also Ask targeting, voice search SEO, FAQ/HowTo schema markup, and direct answers.
-- [Generative Engine Optimization Services](https://rankhighagency.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT visibility, Perplexity citation optimization, entity SEO, and llms.txt discovery.
-- [SEO Packages in Coimbatore](https://rankhighagency.com/services/seo-packages-coimbatore.html): Transparent monthly SEO cost, Local Starter and Growth plans, and custom ecommerce/AI retainers.
+- [SEO Company in Coimbatore (Pillar Page)](https://rankhigh-gamma.vercel.app/): Main agency hub covering all 8 SEO, Maps, pricing, and AI search pages, process, and FAQs.
+- [SEO Services in Coimbatore](https://rankhigh-gamma.vercel.app/services/seo-services-coimbatore.html): Complete monthly SEO covering keyword research, on-page optimization, organic traffic growth, and white-hat link building.
+- [Local SEO Services in Coimbatore](https://rankhigh-gamma.vercel.app/services/local-seo-services-coimbatore.html): Area landing pages, matching NAP citations across Justdial/Sulekha/IndiaMart, and near-me local pack rankings.
+- [Technical SEO Services in Coimbatore](https://rankhigh-gamma.vercel.app/services/technical-seo-services-coimbatore.html): Core Web Vitals speed fixes, Google Search Console indexing cleanup, XML sitemaps, robots.txt, and schema markup.
+- [Ecommerce SEO Services in Coimbatore](https://rankhigh-gamma.vercel.app/services/ecommerce-seo-services-coimbatore.html): Shopify, WooCommerce, and custom online store SEO for category rankings, product descriptions, and Product schema.
+- [Google Business Profile Optimization Coimbatore](https://rankhigh-gamma.vercel.app/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO, weekly posts, business listing accuracy, and ethical review growth.
+- [Answer Engine Optimization Services](https://rankhigh-gamma.vercel.app/services/answer-engine-optimization.html): Featured snippet optimization, People Also Ask targeting, voice search SEO, FAQ/HowTo schema markup, and direct answers.
+- [Generative Engine Optimization Services](https://rankhigh-gamma.vercel.app/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT visibility, Perplexity citation optimization, entity SEO, and llms.txt discovery.
+- [SEO Packages in Coimbatore](https://rankhigh-gamma.vercel.app/services/seo-packages-coimbatore.html): Transparent monthly SEO cost, Local Starter and Growth plans, and custom ecommerce/AI retainers.
 
 ## Company & Audit
 
-- [Search Marketing Specialists Coimbatore (About)](https://rankhighagency.com/search-marketing-specialists-coimbatore.html): E-E-A-T strategy, white-hat SEO standards, and team credentials.
-- [Free SEO Audit in Coimbatore (Contact)](https://rankhighagency.com/free-seo-audit-coimbatore.html): Website SEO review, technical check, Google Maps audit request form, and Peelamedu office contact details.
+- [Search Marketing Specialists Coimbatore (About)](https://rankhigh-gamma.vercel.app/search-marketing-specialists-coimbatore.html): E-E-A-T strategy, white-hat SEO standards, and team credentials.
+- [Free SEO Audit in Coimbatore (Contact)](https://rankhigh-gamma.vercel.app/free-seo-audit-coimbatore.html): Website SEO review, technical check, Google Maps audit request form, and Peelamedu office contact details.
 
 ## Optional
 
-- [XML Sitemap](https://rankhighagency.com/sitemap.xml): Complete list of all 11 indexable pages and image metadata.
-- [Robots.txt](https://rankhighagency.com/robots.txt): Crawler permissions for search engines and AI bots.
-- [Humans.txt](https://rankhighagency.com/humans.txt): Site authorship and technical standards.
+- [XML Sitemap](https://rankhigh-gamma.vercel.app/sitemap.xml): Complete list of all 11 indexable pages and image metadata.
+- [Robots.txt](https://rankhigh-gamma.vercel.app/robots.txt): Crawler permissions for search engines and AI bots.
+- [Humans.txt](https://rankhigh-gamma.vercel.app/humans.txt): Site authorship and technical standards.

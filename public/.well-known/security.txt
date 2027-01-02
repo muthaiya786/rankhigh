@@ -2,4 +2,4 @@
 Contact: mailto:info@rankhighagency.com
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en
-Canonical: https://rankhighagency.com/.well-known/security.txt
+Canonical: https://rankhigh-gamma.vercel.app/.well-known/security.txt
