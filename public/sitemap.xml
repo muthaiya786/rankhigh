@@ -2,13 +2,16 @@
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
   <url>
     <loc>https://rankhigh-gamma.vercel.app/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/" />
     <image:image>
       <image:loc>https://rankhigh-gamma.vercel.app/assets/images/digital-marketing-company-coimbatore-office.webp</image:loc>
       <image:title>SEO Company in Coimbatore Office Workspace</image:title>
@@ -20,57 +23,75 @@
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/seo-services-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/seo-services-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/seo-services-coimbatore.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/local-seo-services-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/local-seo-services-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/local-seo-services-coimbatore.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/technical-seo-services-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/technical-seo-services-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/technical-seo-services-coimbatore.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/ecommerce-seo-services-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/ecommerce-seo-services-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/ecommerce-seo-services-coimbatore.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/google-business-profile-optimization.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/google-business-profile-optimization.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/google-business-profile-optimization.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/answer-engine-optimization.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/answer-engine-optimization.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/answer-engine-optimization.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/generative-engine-optimization.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/generative-engine-optimization.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/generative-engine-optimization.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/services/seo-packages-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/services/seo-packages-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/services/seo-packages-coimbatore.html" />
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/search-marketing-specialists-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/search-marketing-specialists-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/search-marketing-specialists-coimbatore.html" />
     <image:image>
       <image:loc>https://rankhigh-gamma.vercel.app/assets/images/search-marketing-specialists-coimbatore-team.webp</image:loc>
       <image:title>Search Marketing Specialists in Coimbatore Team</image:title>
@@ -78,9 +99,11 @@
   </url>
   <url>
     <loc>https://rankhigh-gamma.vercel.app/free-seo-audit-coimbatore.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-01T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-in" href="https://rankhigh-gamma.vercel.app/free-seo-audit-coimbatore.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rankhigh-gamma.vercel.app/free-seo-audit-coimbatore.html" />
     <image:image>
       <image:loc>https://rankhigh-gamma.vercel.app/assets/images/coimbatore-seo-audit-consultation-room.webp</image:loc>
       <image:title>Coimbatore SEO Audit Consultation Room</image:title>
