@@ -29,6 +29,11 @@
       "source": "/contact.html",
       "destination": "/free-seo-audit-coimbatore.html",
       "permanent": true
+    },
+    {
+      "source": "/pricing.html",
+      "destination": "/services/seo-packages-coimbatore.html",
+      "permanent": true
     }
   ],
   "headers": [

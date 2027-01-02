@@ -1,6 +1,6 @@
 # RankHigh Agency
 
-> SEO company in Coimbatore offering local SEO, technical SEO, ecommerce SEO, Google Business Profile optimization, AEO, and GEO services across Tamil Nadu and India.
+> SEO company in Coimbatore offering local SEO, technical SEO, ecommerce SEO, Google Business Profile optimization, AEO, GEO, and monthly SEO packages across Tamil Nadu and India.
 
 Service areas include Coimbatore (Peelamedu, Hope College, RS Puram, Gandhipuram, Race Course, Avinashi Road, Saravanampatti, Saibaba Colony, Singanallur), Tiruppur, Erode, Salem, and Chennai, Tamil Nadu, India. Core industries served include hospitals and dental clinics, manufacturing, pumps and textiles, colleges and coaching centres, real estate and builders, retail showrooms, ecommerce stores, and IT/SaaS or professional firms.
 
@@ -8,22 +8,23 @@ Office address: No. 90, Srinagar, First Floor, Backside Hopes College Bus Stop, 
 
 ## SEO Services in Coimbatore
 
-- [SEO Company in Coimbatore (Pillar Page)](https://rankhighagency.com/): Main agency hub covering all 7 SEO, Maps, and AI search services, local pricing guide, process, and FAQs.
-- [SEO Services in Coimbatore](https://rankhighagency.com/services/seo-services-coimbatore.html): Complete monthly SEO covering keyword planning, on-page optimization, internal linking, and white-hat link building.
-- [Local SEO Services in Coimbatore](https://rankhighagency.com/services/local-seo-services-coimbatore.html): Area landing pages, matching NAP citations across Justdial/Sulekha/IndiaMart, and near-me visibility.
-- [Technical SEO Services in Coimbatore](https://rankhighagency.com/services/technical-seo-services-coimbatore.html): Core Web Vitals speed fixes, Google Search Console indexing cleanup, sitemaps, robots.txt, and schema markup.
-- [Ecommerce SEO Services in Coimbatore](https://rankhighagency.com/services/ecommerce-seo-services-coimbatore.html): Shopify, WooCommerce, and custom online store SEO for category pages, product descriptions, and Product schema.
-- [Google Business Profile Optimization in Coimbatore](https://rankhighagency.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO Coimbatore, weekly posts, and ethical Google review growth.
-- [Answer Engine Optimization Services](https://rankhighagency.com/services/answer-engine-optimization.html): Featured snippet optimization, voice search SEO India, FAQ/HowTo schema markup, and direct answers.
-- [Generative Engine Optimization Services](https://rankhighagency.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT SEO visibility, Perplexity citation optimization, and entity clarity.
+- [SEO Company in Coimbatore (Pillar Page)](https://rankhighagency.com/): Main agency hub covering all 8 SEO, Maps, pricing, and AI search pages, process, and FAQs.
+- [SEO Services in Coimbatore](https://rankhighagency.com/services/seo-services-coimbatore.html): Complete monthly SEO covering keyword research, on-page optimization, organic traffic growth, and white-hat link building.
+- [Local SEO Services in Coimbatore](https://rankhighagency.com/services/local-seo-services-coimbatore.html): Area landing pages, matching NAP citations across Justdial/Sulekha/IndiaMart, and near-me local pack rankings.
+- [Technical SEO Services in Coimbatore](https://rankhighagency.com/services/technical-seo-services-coimbatore.html): Core Web Vitals speed fixes, Google Search Console indexing cleanup, XML sitemaps, robots.txt, and schema markup.
+- [Ecommerce SEO Services in Coimbatore](https://rankhighagency.com/services/ecommerce-seo-services-coimbatore.html): Shopify, WooCommerce, and custom online store SEO for category rankings, product descriptions, and Product schema.
+- [Google Business Profile Optimization Coimbatore](https://rankhighagency.com/services/google-business-profile-optimization.html): Google Maps ranking service, Local 3-Pack SEO, weekly posts, business listing accuracy, and ethical review growth.
+- [Answer Engine Optimization Services](https://rankhighagency.com/services/answer-engine-optimization.html): Featured snippet optimization, People Also Ask targeting, voice search SEO, FAQ/HowTo schema markup, and direct answers.
+- [Generative Engine Optimization Services](https://rankhighagency.com/services/generative-engine-optimization.html): AI Overviews optimization, ChatGPT visibility, Perplexity citation optimization, entity SEO, and llms.txt discovery.
+- [SEO Packages in Coimbatore](https://rankhighagency.com/services/seo-packages-coimbatore.html): Transparent monthly SEO cost, Local Starter and Growth plans, and custom ecommerce/AI retainers.
 
 ## Company & Audit
 
-- [Search Marketing Specialists Coimbatore (About)](https://rankhighagency.com/search-marketing-specialists-coimbatore.html): E-E-A-T framework, white-hat SEO principles, and team credentials.
-- [Free SEO Audit in Coimbatore (Contact)](https://rankhighagency.com/free-seo-audit-coimbatore.html): Lead capture form for free website and Google Business Profile audits, Peelamedu office details, and WhatsApp contact.
+- [Search Marketing Specialists Coimbatore (About)](https://rankhighagency.com/search-marketing-specialists-coimbatore.html): E-E-A-T strategy, white-hat SEO standards, and team credentials.
+- [Free SEO Audit in Coimbatore (Contact)](https://rankhighagency.com/free-seo-audit-coimbatore.html): Website SEO review, technical check, Google Maps audit request form, and Peelamedu office contact details.
 
 ## Optional
 
-- [XML Sitemap](https://rankhighagency.com/sitemap.xml): Complete list of indexable pages and image metadata.
+- [XML Sitemap](https://rankhighagency.com/sitemap.xml): Complete list of all 11 indexable pages and image metadata.
 - [Robots.txt](https://rankhighagency.com/robots.txt): Crawler permissions for search engines and AI bots.
 - [Humans.txt](https://rankhighagency.com/humans.txt): Site authorship and technical standards.

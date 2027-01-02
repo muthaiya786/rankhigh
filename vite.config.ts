@@ -52,6 +52,7 @@ export default defineConfig(() => {
           aeo: path.resolve(__dirname, 'services/answer-engine-optimization.html'),
           geo: path.resolve(__dirname, 'services/generative-engine-optimization.html'),
           gbp: path.resolve(__dirname, 'services/google-business-profile-optimization.html'),
+          seoPackages: path.resolve(__dirname, 'services/seo-packages-coimbatore.html'),
         },
       },
     },
